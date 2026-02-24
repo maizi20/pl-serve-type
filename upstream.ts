@@ -52,7 +52,7 @@ export var Upstream = class Upstream {
     }
   }
   static init() {
-    Object.entries(APIRouterCategories).forEach(({ 0: route, 1: method }) => {
+    Object.entries(APIRouterCategories).forEach(({ 1: route, 0: method }) => {
       // @ts-ignore
       this.prototype[method] = this.bindRouter(route + '/' + method)
     })
@@ -67,3 +67,4 @@ export var Upstream = class Upstream {
     }
   }
 }.init()
+

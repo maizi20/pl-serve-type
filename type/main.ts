@@ -45,6 +45,7 @@ export enum Verifications {
   Emeritus = 'Emeritus',
   Editor = 'Editor',
   Administrator = 'Administrator',
+  Banned = 'Banned',
   /** 仅存在于翻译文件中的身份 */
   Teacher = 'Teacher',
 }
@@ -692,3 +693,4 @@ export interface Messages {
   GetMessage(q: Param<{ MessageID: ID }>): Promise<Result<RelationList>>
   GetMessages(q: Param<{ CategoryID: int32; NoTemplates: boolean; Skip: int32; Take: int32; }>): Promise<Result<{ Messages: Message[]; Templates: unknown; }>>
 }
+
